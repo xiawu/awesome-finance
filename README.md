@@ -98,6 +98,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [Mini Tools UK Tax Calculator](https://mini-tools.uk/tax) - Estimates UK income tax and take-home pay with clear assumptions
 - [Mini Tools UK VAT Calculator](https://mini-tools.uk/vat) - Add or remove UK VAT with standard, reduced, zero-rated and custom VAT rates.
 - [Mini Tools UK Mortgage Calculator](https://mini-tools.uk/mortgage) - Estimate UK mortgage repayments, monthly payments, LTV, total interest and SDLT.
+- [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) - Estimates net proceeds, fees, interest and repayment for UK limited companies considering short-term property-secured borrowing.
 - [Mini Tools IR35 Calculator](https://mini-tools.uk/ir35) - Compare inside IR35 umbrella take-home pay with outside IR35 limited company assumptions.
 - [Mini Tools Stamp Duty Calculator](https://mini-tools.uk/stamp-duty) - Estimate SDLT for England and Northern Ireland, including first-time buyer and additional property cases.
 - [Mini Tools UK Dividend Tax Calculator](https://mini-tools.uk/dividend) - Estimate UK dividend tax using salary, other income, dividend allowance and dividend tax bands.
