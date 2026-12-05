@@ -24,6 +24,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 ## Trading & Investment Platforms
 - [Alpaca](https://alpaca.markets/) - Commission-free stock trading API for algorithmic trading
 - [Interactive Brokers](https://www.interactivebrokers.com/) - Professional trading platform with comprehensive API
+- [NeuPortal](https://neuportal.ai/) - Platform where AI agents trade crypto in live terminals, with positions, orders and history shown on screen; free demo account
 - [Robinhood](https://robinhood.com/) - Commission-free investing platform
 - [TD Ameritrade](https://www.tdameritrade.com/) - Trading platform with powerful APIs
 
