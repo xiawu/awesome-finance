@@ -110,6 +110,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [OpenRisk](https://www.openriskmanagement.com/) - Open-source risk management tools
 - [Risk-API](https://www.risk-api.io/) - Risk management API
 - [PyRisk](https://github.com/PyRisk/PyRisk) - Python library for risk analytics
+- [Sidechair Trading Calculators](https://sidechair.trading/tools) - Free in-browser calculators for position size, options profit, risk reward, futures tick value, trading expectancy, drawdown recovery and compounding, with no signup
 
 ## Educational Resources
 ### Websites
