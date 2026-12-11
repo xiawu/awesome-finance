@@ -103,6 +103,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [Mini Tools UK Dividend Tax Calculator](https://mini-tools.uk/dividend) - Estimate UK dividend tax using salary, other income, dividend allowance and dividend tax bands.
 - [Mint](https://mint.intuit.com/) - Personal finance and budgeting tool
 - [YNAB](https://www.ynab.com/) - Zero-based budgeting software
+- [Life Insurance Cost Calculator](https://hansgoldstein.com/calculators/life-insurance-cost-calculator/) - Free calculator showing monthly term, whole life and universal life price ranges by age, with a CD and MYGA rate comparison
 - [Personal Capital](https://www.personalcapital.com/) - Investment and wealth management platform
 - [GnuCash](https://www.gnucash.org/) - Open-source accounting software
 
