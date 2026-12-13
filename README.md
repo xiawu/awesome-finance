@@ -102,6 +102,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [Mini Tools Stamp Duty Calculator](https://mini-tools.uk/stamp-duty) - Estimate SDLT for England and Northern Ireland, including first-time buyer and additional property cases.
 - [Mini Tools UK Dividend Tax Calculator](https://mini-tools.uk/dividend) - Estimate UK dividend tax using salary, other income, dividend allowance and dividend tax bands.
 - [Mint](https://mint.intuit.com/) - Personal finance and budgeting tool
+- [The PayDates](https://thepaydates.com) - Independent, non-government listings of US SNAP and federal benefit payment dates by state and program.
 - [YNAB](https://www.ynab.com/) - Zero-based budgeting software
 - [Personal Capital](https://www.personalcapital.com/) - Investment and wealth management platform
 - [GnuCash](https://www.gnucash.org/) - Open-source accounting software
