@@ -105,6 +105,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [YNAB](https://www.ynab.com/) - Zero-based budgeting software
 - [Personal Capital](https://www.personalcapital.com/) - Investment and wealth management platform
 - [GnuCash](https://www.gnucash.org/) - Open-source accounting software
+- [CinchDollars Free Calculators](https://www.cinchdollars.com/tools) - Zero-login calculators for side-hustle hourly ROI, PayPal/Payoneer/Stripe payout fees, and USD-to-INR conversion
 
 ## Risk Management
 - [OpenRisk](https://www.openriskmanagement.com/) - Open-source risk management tools
