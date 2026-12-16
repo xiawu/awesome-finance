@@ -115,6 +115,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 ### Websites
 - [Investopedia](https://www.investopedia.com/) - Financial education website
 - [Khan Academy - Finance](https://www.khanacademy.org/economics-finance-domain) - Free finance courses
+- [Savvy SIE](https://savvysie.com/) - Free practice questions and lessons for FINRA's Securities Industry Essentials (SIE) exam
 - [Wall Street Oasis](https://www.wallstreetoasis.com/) - Financial careers community
 
 ### Investment Principles
