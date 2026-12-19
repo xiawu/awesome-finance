@@ -51,6 +51,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
   - Cross-asset correlations
   - Interactive charts and dashboards
   - Economic indicators and market trends
+- [Unhidea](https://unhidea.com/en/) - Institutional equity research commentary, multi-bank briefings, and live market intelligence desks (flash, macro/earnings calendars, Congress trades, SPX options stress) with a read-only remote MCP server (https://unhidea.com/en/mcp)
 
 ## Libraries & SDKs
 ### Python
