@@ -93,6 +93,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [Binance](https://www.binance.com/) - Cryptocurrency exchange with extensive API
 - [MetaMask](https://metamask.io/) - Ethereum wallet and gateway
 - [CryptoCompare](https://www.cryptocompare.com/) - Cryptocurrency market data
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) - Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, Signals, and a keyless MCP server
 
 ## Personal Finance
 - [Mini Tools UK Tax Calculator](https://mini-tools.uk/tax) - Estimates UK income tax and take-home pay with clear assumptions
