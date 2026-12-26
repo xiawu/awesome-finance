@@ -195,6 +195,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Deep reinforcement learning for trading
 - [Blankly](https://github.com/blankly-finance/blankly) - Unified interface for trading and backtesting
 - [Chartscout](https://chartscout.io) - Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
+- [QuantLabs](https://quantlabs.ca) - No-code backtesting for US stocks and ETFs on point-in-time data, with free stock research, comparison and portfolio risk tools
 
 
 ## Trading Frameworks
