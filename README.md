@@ -51,6 +51,7 @@ A curated list of awesome financial software, libraries, resources, and tools.
   - Cross-asset correlations
   - Interactive charts and dashboards
   - Economic indicators and market trends
+- [DeltaScreener](https://deltascreener.com/screener) - Free US stock screener with 100+ fundamental filters across 4,800+ stocks, no sign-up needed
 
 ## Libraries & SDKs
 ### Python
